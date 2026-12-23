@@ -1,4 +1,3 @@
-Cole Fenner — Robotics & Mechanical Design Engineer
-M.S. Robotics (Oregon State, 2025) with a focus on actuator systems, kinematic design, and hardware prototyping. Currently building and testing robotic mechanical systems at Meta via Sigma Design.
-Background spans CNC machining, composite manufacturing, ODrive motor control, ROS2, and CAD across Fusion 360, SolidWorks, Siemens NX, and Onshape. Passionate about the intersection of mechanical design and robotics — from drivetrain modules to 2DOF projectile launchers.
-Previously led a 30+ member FRC robotics team to top-10 world recognition. Always building something.
+Mechanical Engineer with an M.S. in Robotics, experienced in designing motorized gearboxes and belt 
+drives. Own test fixtures for Meta’s robotic prototypes, working directly with designers. Research 
+background in kinematic design and ROS-based motor control.
